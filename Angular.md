@@ -17,7 +17,7 @@ For each measurement unit:
           * value
           * unit
 
-For development purpose, we created a fake db which is stored in the repo. To use the database, open git bash where it is stored. Type following commands:
+For development purpose, we created a fake db which is stored in the repo. To use the [database](https://github.com/ImmersiveStorytelling/CA-immersive/tree/master/Web/testdb), open git bash where it is stored. Type following commands:
 * npm install -g json-server (only on init)
 * json-server --watch db.json -p 4000
    
